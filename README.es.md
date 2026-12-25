@@ -47,6 +47,13 @@ le cuesta:
 | ![Guitarra](screenshots/guitarra-leccion.png) | ![Afinador](screenshots/afinador.png) |
 | *Mástil con cuerda, traste y dedo.* | *Afinador: «Grave · 22 cents».* |
 
+**También:** canciones con partitura, una biblioteca clásica de dominio público con buscador, bucle por
+compás, lecciones de teoría y calibración del piano.
+
+| | | |
+|---|---|---|
+| ![Camino de piano en el celular](screenshots/movil-camino.png) | ![Lección en el celular](screenshots/movil-leccion.png) | ![Camino de guitarra en el celular](screenshots/movil-guitarra.png) |
+
 ## Decisiones técnicas destacadas
 - **Escucha activa, no solo detección de tono.** La entrada por micrófono recorre una tubería propia:
   energía y ataque por fotograma → detección de tono McLeod (implementación propia) → rastreador de
@@ -70,8 +77,8 @@ le cuesta:
   interfaz y experiencia, arquitectura; agentes de IA), commits pequeños, evidencias en video y cierre.
 
 ## Números del repositorio
-1.375 pruebas unitarias, de integración y de interfaz · 58 pruebas de extremo a extremo en Edge ·
-contraste AA comprobado por pruebas. Desarrollado en 19 días (13–31 de octubre de 2026).
+1.801 pruebas unitarias, de integración y de interfaz · 108 pruebas de extremo a extremo ·
+contraste AA comprobado por pruebas. Primera versión en 19 días (13–31 de octubre de 2026); sigue en desarrollo.
 
 ## Resultado
 Fases 0 a 3 y la etapa 1 de guitarra completadas: escucha por micrófono, ajustes, terceras y acordes,

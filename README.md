@@ -38,6 +38,8 @@ they struggle with most:
   streak and a daily goal.
 - **🎸 Two instruments in one app.** Piano (6 units, 32 lessons) and guitar (3 units, 14 lessons,
   fretboard and tuner), each with its own path and progress.
+- **🎼 Sheet music and songs.** Lessons and songs can be read on a staff; a searchable classical library
+  (public-domain pieces), bar-by-bar looping, theory lessons and a piano calibration step.
 - **🔁 Weak-spot review.** «Practice 3 min» builds a lesson on the spot with the notes you miss most,
   and the keyboard heat map shows which ones slip away.
 - **📱 Fits in 320 px** with no horizontal scrolling, and meets AA contrast, verified by tests.
@@ -52,6 +54,10 @@ they struggle with most:
 | *Stars, accuracy and what was hardest.* | *Keyboard heat map and accuracy curve.* |
 | ![Guitar](screenshots/guitarra-leccion.png) | ![Tuner](screenshots/afinador.png) |
 | *Fretboard with string, fret and finger.* | *Tuner: «Flat · 22 cents».* |
+
+| | | |
+|---|---|---|
+| ![Piano path on a phone](screenshots/movil-camino.png) | ![Lesson on a phone](screenshots/movil-leccion.png) | ![Guitar path on a phone](screenshots/movil-guitarra.png) |
 
 ## Key technical decisions
 - **Active listening, not just pitch detection.** Microphone input goes through its own pipeline:
@@ -76,8 +82,8 @@ they struggle with most:
   pedagogy, UI and experience, architecture; AI agents), small commits, video evidence and a closing report.
 
 ## Repository numbers
-1,375 unit, integration and UI tests · 58 end-to-end tests in Edge · AA contrast verified by tests.
-Built in 19 days (October 13–31, 2026).
+1,801 unit, integration and UI tests · 108 end-to-end tests · AA contrast verified by tests.
+First version built in 19 days (October 13–31, 2026); in active development since.
 
 ## Result
 Phases 0 to 3 and guitar stage 1 are complete: microphone listening, settings, thirds and chords, a
@@ -86,8 +92,8 @@ phase leaves its report, its video and its screenshots.
 
 **What is missing, plainly:** all test audio is synthetic. The thresholds for the tuner and the low
 guitar strings come from simulations and still need to be confirmed with a real piano and guitar.
-Pending: guitar arpeggios and chords, tablature, songs bar by bar, and the adaptive engine for
-practice by sections.
+Pending: guitar arpeggios and chords, tablature and the adaptive engine for practice by
+sections.
 
 ## My role
 A personal project built by me from start to finish: product and scope of each phase, architecture,
